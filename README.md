@@ -6,6 +6,8 @@
 
 <h1 align="center">Redline</h1>
 
+<p align="center"><img src="docs/media/cover.png" alt="The Redline homepage: mark it in red, we will knock it out"></p>
+
 <p align="center"><strong>Mark it in red. We'll knock it out.</strong></p>
 
 <p align="center">
